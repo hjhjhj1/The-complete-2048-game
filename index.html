@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>2048 游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>2048</h1>
+            <div class="scores-container">
+                <div class="score-container">
+                    <div class="score-label">分数</div>
+                    <div class="score-value" id="score">0</div>
+                </div>
+                <div class="score-container">
+                    <div class="score-label">最高分</div>
+                    <div class="score-value" id="best-score">0</div>
+                </div>
+            </div>
+        </div>
+        <div class="controls">
+            <button id="undo-btn" class="btn" disabled>撤销</button>
+            <button id="new-game-btn" class="btn">新游戏</button>
+        </div>
+        <div class="game-board" id="game-board">
+            <!-- 4x4 棋盘将通过 JavaScript 动态生成 -->
+        </div>
+        <div class="game-message" id="game-message">
+            <div class="message-content">
+                <h2 id="message-title">游戏结束</h2>
+                <p id="message-text">你的最终分数是：<span id="final-score">0</span></p>
+                <button id="try-again-btn" class="btn">再试一次</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
